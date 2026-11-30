@@ -50,6 +50,134 @@ main {
     font-size: 40px;
 }
 
+/* Caves */
+#caveOne {
+    position: absolute;
+    top: 20%;
+}
+#caveTwo {
+    position: absolute;
+    bottom: 15%;
+}
+.individuals {
+    display: none;
+    font-size: 30px;
+
+    white-space: nowrap;
+    overflow: hidden;
+    user-select: none;
+}
+.individuals div {
+    color: rgba(255, 255, 255, 0.5);
+    filter: drop-shadow(1px 1px 10px rgb(255, 255, 255, 0.5));
+}
+
+.bird {
+    color: rgba(70, 200, 255, 0.8) !important;
+    filter: drop-shadow(1px 1px 10px rgba(70, 200, 255, 0.8)) !important;
+}
+.em {
+    color: rgba(150, 70, 255, 0.8) !important;
+    filter: drop-shadow(1px 1px 10px rgba(150, 70, 255, 0.8)) !important;
+}
+.number {
+    animation: scroll 8s linear infinite, rainbow 8s linear infinite !important; /* copies rightScroll */
+    animation-direction: reverse !important;
+    filter: none !important;
+}
+.correct {
+    color: rgba(70, 255, 70, 0.8) !important;
+    filter: drop-shadow(1px 1px 10px rgb(70, 255, 70, 0.8)) !important;
+}
+.wrong {
+    color: rgba(255, 70, 70, 0.5) !important;
+    filter: drop-shadow(1px 1px 10px rgb(255, 70, 70, 0.8)) !important;
+}
+.leftScroll {
+    display: inline-block;
+    padding: 10px;
+
+    animation: scroll 8s linear infinite;
+}
+.rightScroll {
+    display: inline-block;
+    padding: 10px;
+
+    animation: scroll 8s linear infinite;
+    animation-direction: reverse;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to { 
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes rainbow {
+	0%, 100% {
+		color: rgb(255, 0, 0);
+		text-shadow: 0px 0px 6px #9d3636;
+	}
+
+	8% {
+		color: rgb(255, 127, 0);
+		text-shadow: 0px 0px 6px #9d7036;
+	}
+
+	16% {
+		color: rgb(255, 255, 0);
+		text-shadow: 0px 0px 6px #9d9836;
+	}
+
+	25% {
+		color: rgb(127, 255, 0);
+		text-shadow: 0px 0px 6px #5f9d36;
+	}
+
+	33% {
+		color: rgb(0, 255, 0);
+		text-shadow: 0px 0px 6px #369d36;
+	}
+
+	41% {
+		color: rgb(0, 255, 127);
+		text-shadow: 0px 0px 6px #369d6a;
+	}
+
+	50% {
+		color: rgb(0, 255, 255);
+		text-shadow: 0px 0px 6px #369d9d;
+	}
+
+	58% {
+		color: rgb(0, 127, 255);
+		text-shadow: 0px 0px 6px #36639d;
+	}
+
+	66% {
+		color: rgb(0, 0, 255);
+		text-shadow: 0px 0px 6px #38369d;
+	}
+
+	75% {
+		color: rgb(127, 0, 255);
+		text-shadow: 0px 0px 6px #64369d;
+	}
+
+	83% {
+		color: rgb(255, 0, 255);
+		text-shadow: 0px 0px 6px #9d3698;
+	}
+
+	91% {
+		color: rgb(255, 0, 127);
+		text-shadow: 0px 0px 6px #9d3676;
+	}
+}
+
 /* Other */
 #hs {
     margin-top: 60px;
@@ -78,15 +206,34 @@ custom::before {
     background-clip: text;
 }
 
+
 [text="You seem lost."] {
     --effect: linear-gradient(0deg,rgb(37, 105, 208) 0%, rgb(253, 182, 66) 80%);
     --size: 100px;
 }
+[text="You seem alone."] {
+    --effect: linear-gradient(0deg,rgb(37, 105, 208) 0%, rgb(253, 182, 66) 80%);
+    --size: 100px;
+}
+[text="You seem inquisitive."] {
+    --effect: linear-gradient(0deg,rgb(37, 105, 208) 0%, rgb(253, 182, 66) 80%);
+    --size: 100px;
+}
+
 [text="Perhaps not."] {
     --effect: linear-gradient(2.8deg,rgba(0, 0, 0, 1) 0%, rgb(0, 0, 0) 19%, rgba(43, 43, 43, 1) 26%, rgba(24, 24, 24, 1) 34%, rgb(6, 6, 6) 40%, rgba(13, 13, 13, 1) 59%, rgba(77, 76, 76, 1) 77%, rgb(22, 22, 22) 86%, rgba(48, 48, 48, 1) 100%);
     --size: 60px;
 }
+[text="Nothing good will come out of this."] {
+    --effect: linear-gradient(2.8deg,rgba(0, 0, 0, 1) 0%, rgb(0, 0, 0) 19%, rgba(43, 43, 43, 1) 26%, rgba(24, 24, 24, 1) 34%, rgb(6, 6, 6) 40%, rgba(13, 13, 13, 1) 59%, rgba(77, 76, 76, 1) 77%, rgb(22, 22, 22) 86%, rgba(48, 48, 48, 1) 100%);
+    --size: 60px;
+}
+
 [text="...Come back later, alone."] {
+    --effect: linear-gradient(24deg,rgb(16, 16, 16) 0%, rgb(12, 12, 12) 19%, rgba(43, 43, 43, 1) 26%, rgb(33, 33, 33) 34%, rgba(0, 0, 0, 1) 40%, rgba(13, 13, 13, 1) 59%, rgba(77, 76, 76, 1) 77%, rgba(18, 18, 18, 1) 86%, rgba(48, 48, 48, 1) 100%);
+    --size: 40px;
+}
+[text="But you already knew that, didn't you?"] {
     --effect: linear-gradient(24deg,rgb(16, 16, 16) 0%, rgb(12, 12, 12) 19%, rgba(43, 43, 43, 1) 26%, rgb(33, 33, 33) 34%, rgba(0, 0, 0, 1) 40%, rgba(13, 13, 13, 1) 59%, rgba(77, 76, 76, 1) 77%, rgba(18, 18, 18, 1) 86%, rgba(48, 48, 48, 1) 100%);
     --size: 40px;
 }
@@ -124,5 +271,8 @@ custom::before {
 @media (max-width: 960px) {
     #back {
         font-size: 30px;
+    }
+    #caveOne, #caveTwo {
+        display: none !important;
     }
 }
