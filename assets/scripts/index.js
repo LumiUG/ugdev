@@ -144,7 +144,6 @@ const randMessages = [
     "awawawawawawawa",
     "\"vcf hg\"",
     "Press F5?",
-    // "Half Sun Games.....",
     "Did you check out my games yet?",
     ":3",
     ":3c",
@@ -182,7 +181,13 @@ const randMessages = [
     "And all my friends could see it, and all my friends knew", // 867 - January
     "Driving through Houston, we have a problem", // Sings: The Inimitable Sound of Archie Henderson - Driving Through Houston
     "Heart attacks, yeah every single day now!", // Silly Love Songs For Unfortunate Breakups - Power Walker
-    "Blurring out the dreams we had and all the time with you" // UNBEATABLE (ALBUM) - NO SIGNAL
+    "Blurring out the dreams we had and all the time with you", // UNBEATABLE (ALBUM) - NO 
+    "but if i'm not creating, what the fuck am i for?", // Jamie Paige - Bittersweet
+    "Hour 9 of driving...", // Jamie Paige - Clouddrop
+    "Baby do you know what you wanna hear?", // Jamie Paige - Clouddrop
+    "cleaning supplies, sowing supplies, cleaning supplies...", // MEMODEMO - ㅇㅅㅇ
+    "we're waiting for the crash to happen", // 909 Crash - robinbird
+    "this is my final song" // The End of the Information Age - robinbird
 ];
 
 var tooltip = document.getElementById("tooltip");
