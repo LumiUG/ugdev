@@ -9,7 +9,7 @@
 				},
 				"documents": {
 					"todo-list.txt": "[ye]1)[/] Create a chat command system. (actually... a mailing system would be cooler)\n[re]2)[/] Find a way to view user passwords. The encryption isn't the best, anyways.\n[gr]3)[/] Protected, signed folders/files and user specific folders.\n[gr]4)[/] Better groups? A folder seems lame.\n-[or]root[/]\n\n...You forgot to make this file hidden.\n-[lg]guest[/]\n\nWell, shit. Feel free to look into it.\n-[or]root[/]",
-					"!new-todo-list.txt": "ugh i'll just put everything here later who cares\n-[or]root[/]",
+					"!new-todo-list.txt": "i'll just put everything here later, who cares\n-[or]root[/]",
 					"kitty.html": "Hey guys!! Check this out...!\n<img src=\"https://ugdev.xyz/assets/images/artwork/Fucking%20Kity.png\" style=\"width: 200px;\">\n-[lg]guest[/]\n\nkitty! thank you for uploading :]\n~[rw]Seven[/]",
 					"egg-recipe.egg": "ok ok ok ok ok hear me out so first you take an egg and then\n-[lg]guest[/]\n\ninspirational\n-[pi]neoma[/]\n\nI'll make an actual recipe someday (if you know what i mean)\n-[lb]lumi[/]",
 					"asdcrtyascdrkatsdca.y6ftgv": "yhtcdk,cykxftgedrjm\n-[lg]guest[/]\n\nk3ujilu y6igl luihu6yb\n-[mg]sickle[/]",
@@ -61,8 +61,15 @@
 					},
 					"studies": {
 						"species.txt": "[lb]<h5>\"Why are there so many of us?\"</h5>[/]\nI'll use this document to write down any interesting species I find whilst travelling.\n\n<h2>[lg]Protogen</h2>Critters mainly from \"Zenith\".\nThough, I've seen them around pretty much everywhere.\n\nI've had quite my share of encounters with them, and they seem... complex!\n\nProtogen seem to have augments similar to us, but not quite!\nThey're somewhat standarized, too, which is cool.\n\nThey're a lovely lot, I've grown to like the space \"toasters\".\nNow that I think about it, why toasters?",
-						"sun.txt": "[lg]*[/] Able to glow some of my feathers and fur.\n[lg]*[/] Glow is dependent on how I feel?\n[lg]*[/] My eyes glow too? I'm surprised it doesn't affect my sight.\n[lg]*[/] Masses of light recharge it, <s>must be potent enough?</s> yeah.\n[lg]*[/] It's warm, warm enough to be uncomfortable to others.\n[lg]*[/] Tail seems to be my brightest point.\n[lg]*[/] I can regenerate tissue?? I can heal stuff?? Needs testing.\n[lg]*[/] <s>What about a moon?</s> let's not get stupid.\n[lg]*[/] Different sources seem to take longer to recharge it.\n[lg]*[/] Seems I can withstand heat better than others?\n[lg]*[/] I feel like shit if I'm fully out, not testing this again. I don't feel like passing out, again.\n\n<h2>TODO</h2>How did I get this? When did I get it?\nWhy is it that I pass out if I'm empty? Would it kill me??\nTalk to ex-exploration teams.\nThere's probably examples of this happening somewhere, find them."
+						"sun.txt": "[lg]*[/] Able to glow some of my feathers and fur.\n[lg]*[/] Glow is dependent on how I feel?\n[lg]*[/] My eyes glow too? I'm surprised it doesn't affect my sight.\n[lg]*[/] Masses of light recharge it, <s>must be potent enough?</s> yeah.\n[lg]*[/] It's warm, warm enough to be uncomfortable to others.\n[lg]*[/] Tail seems to be my brightest point.\n[lg]*[/] I can regenerate tissue?? I can heal stuff?? Needs testing.\n[lg]*[/] <s>What about a moon?</s> let's not get stupid.\n[lg]*[/] Different sources seem to take longer to recharge it.\n[lg]*[/] Seems I can withstand heat better than others?\n[lg]*[/] I feel like shit if I'm fully out, not testing this again. I don't feel like passing out, again.\n\n<h2>TODO</h2>How did I get this? When did I get it?\nWhy is it that I pass out if I'm empty? Would it kill me??\nTalk to ex-exploration teams.\nThere's probably examples of this happening somewhere, find them.",
+						"breakthrough.txt": "Regarding my studies... Odo has been helping me with stuff, i'll be probably not sharing more stuff here until i figure stuff out."
 					}
+				}
+			},
+			"ø": {
+				"permissions": { "allowedUsers": ["ø"] },
+				"documents": {
+					"placeholder.txt": "PLACEHOLDER"
 				}
 			},
 			"neoma": {
@@ -115,14 +122,14 @@
 			},
 			"caves": {
 				"entrance": {
-					"permissions": { "allowedUsers": ["lumi"] },
+					"permissions": { "allowedUsers": ["lumi", "ø"] },
 					"null.null": "You shouldn't be here yet."
 				},
 				"caved.in": "[lg]What if you were nothing?[/]\n<p style='position: relative; top: -10px; left: 20px;'>[lg]What if you were nothing?[/]</p>\n<p style='position: relative; top: -75px; left: 55px;'>[lg]What if you were nothing?[/]</p>\n<p style='position: relative; top: -160px; left: 100px;'>[lg]What if you were nothing?[/]</p>\n<p style='position: relative; top: -245px; left: 20px;'>[lg]What if you were nothing?[/]</p>\n<p style='position: relative; top: -325px; left: 90px;'>[lg]What if you were nothing?[/]</p>\n<p style='position: relative; top: -180px; left: 420px;'>[lg]Nothing[/]</p>\n<p style='position: relative; top: -180px; left: 800px;'>[lg]a&nbsp;&nbsp;t[/]</p><nothing style='position: relative; top: -100px; left: 100px; display: none;'>/404?cave=555886444</nothing>\n<p style='position: relative; top: 0px; left: 200px;'>[lg]a&nbsp;&nbsp;&nbsp;l&nbsp;&nbsp;&nbsp;l[/]</p>\n<p style='position: relative; top: -80px; left: 420px;'>[lg]?[/]</p>"
 			},
 			"avalon": {
 				"worlds.log": "I've been thinking about installing this terminal somewhere on other worlds that I visit, and they seem to like the idea!\nI'm unsure as to how I'd contact the creator? Do they even have access to this terminal...?\nEh, doesn't matter. I'll ask [or]root[/] if they have any leads.\n\nSo uh, I'll probably make a 3D copy of my own terminal and try to do a recreation, but it'll take time.\nIf someone has any tips or can help me with gathering materials, do let me know! I'll treat this as a small side thing meanwhile.\n-[lb]lumi[/]\n\ndude that's me.\n-[or]root[/]\n\noh!\n-[lb]lumi[/]",
-				"guys!!.txt": "It feels a bit lonely being the only one in avalon with this thing. I'm debating if I should share it with my pack... But I don't want to freak them out!\nOh, but they might think this is so cool.\n\nThoughts?\n-[lb]lumi[/]\n\nOh yeah totally go for it\n-[lg]guest[/]\n\nwho even are you?? please just create an account, i will go insane :<\n-[lb]lumi[/]"
+				"guys!!.txt": "It feels a bit lonely being the only one in avalon with this thing. I'm debating if I should share it with my pack... But I don't want to freak them out!\nOh, but they might think this is so cool.\n\nThoughts?\n-[lb]lumi[/]\n\nOh yeah totally go for it\n-[lg]guest[/]\n\nwho even are you?? please just create an account, i will go insane :<\n-[lb]lumi[/]\n\nI could visit.\n-[od]ø[/]"
 			},
 			"timescales.md": "\"Sure, this is a neat concept\" you might be thinking.\n\n\"But everyone has a different timescale!\" that's the fun part.\n\nThis terminal syncs up actions through it as if the same amount of time passed between universes.\n\nLets take for example \"[bl]Earth[/]\". A cycle there is 24 hours.\nNow, we'll say that a file is created at 3:00, and then edited at 3:05... Five minutes! (In [bl]Earth[/] time)\nThis change would be reflected in all universes at the same rate as [bl]Earth[/], so for example [lb]Avalon[/] would acquire this edited file in \"5 minutes\" with their in-universe time scale.\n\nHopefully that made sense.\n-[or]root[/]"
 		},
@@ -165,10 +172,12 @@
 			},
 			"readme.md": "A chatting software is being built! Please use this very rudimentary implementation meanwhile.\n-[or]root[/]\n\nOh and if you're trying to contact the [rw]Original[/], only do it when given permission. They'll contact you directly if they need anything.\nThe group is being worked on, but we should wait for the software first so we can coordinate properly.\n-[or]root[/]",
 			"notice.event": "Currently, visitors from \"[bl]Earth[/]\" and near them have no access to creating accounts or editing files, sorry for the trouble! It'll be a while before we get that back up and running.\n\nShould you see any unsigned users, it's probably from [bl]Earth[/] or any related, close by universes.\nThough, I'm pretty sure we only have terminal access set up there.\n-[or]root[/]",
+			"inquiry.txt": "Lumi has recently introduced me to this \"terminal\".\nI may be late, therefore, is it acceptable for me to join you all?\n-[od]ø[/]\n\nOf course.\nYou'll still have to wait for the completion of this software, though.\n-[or]root[/]\n\n...That is okay, thank you.\n-[od]ø[/]",
 			"sickle.chat": "...no\n-[mg]sickle[/]\n\nHow about yes!\n-[lb]lumi[/]\n\nno...!\n-[mg]sickle[/]",
 			"lumi.chat": "That sounds awesome! I'll probably pass on using this until the software is finished, though.\n\nIf you need help, do let me know! (What programming language...?)\n-[lb]lumi[/]\n\nYeah, I'll send you the in-progress source.\n-[or]root[/]",
 			"neoma.chat": "Feel free to edit this file for messaging! ^-^\n-[pi]neoma[/]\n\nYou smell :>\n-[lb]lumi[/]",
-			"seven.chat": "hii!! :]\n~[rw]Seven[/]\n\nNo, uh, Seven, you all don't get a chat just yet.\n-[or]root[/]\n\noh! sorry! =w='\n~[rw]Seven[/]\n\nNo worries.\n-[or]root[/]"
+			"seven.chat": "hii!! :]\n~[rw]Seven[/]\n\nNo, uh, Seven, you all don't get a chat just yet.\n-[or]root[/]\n\noh! sorry! =w='\n~[rw]Seven[/]\n\nNo worries.\n-[or]root[/]",
+			"ø.chat": "I don't believe I'm able to reply in a timely manner... sorry about that.\n-[od]ø[/]\n\nThat's okay! I think everyone here takes a while anyways.\n-[lb]lumi[/]"
 		},
 		"others": {
 			"permissions": { "allowedUsers": ["original", "root"] },
@@ -182,6 +191,11 @@
 		},
 		"groups": {
 			"rules.md": "1) Use common sense, or I'll delete your group.\n2) Every group must have a \"welcome.group\" file, with some information.\n3) You may password protect groups, and/or hide them.\n-[or]root[/]\n\n<h3>[lg][FILE LOCKED][/]</h3>",
+			"stars": {
+				"permissions": { "allowedUsers": ["lumi", "ø"] },
+				"welcome.group": "[ye]A group for stars and only stars.[/]\nWe don't expect more people other than us two to be here.\nHii Odo!\n\n<h3>[lg][FILE LOCKED][/]</h3>",
+				"why.txt": "Did you really need to make a group for us?\n-[od]ø[/]\n\nI think it's cute, come on.\nPlus, we can use it as a small thing to leave to-do's...\nOr funny stuff we want to share!\n-[lb]lumi[/]\n\nIt is cute.\n-[od]ø[/]"
+			},
 			"mazers": {
 				"permissions": { "password": "maze" },
 				"welcome.group": "Welcome, fellow mazer!\n\nThis group is dedicated to you all, *mazers*, where we find, create, and solve mazes.\n\nCurrently, we do not have rules set up.\nFeel free to add anything maze related in here.\n-[lg]mazer[/]",

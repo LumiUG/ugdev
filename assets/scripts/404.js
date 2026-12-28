@@ -11,6 +11,7 @@ var page = document.getElementById("page");
 var bird = "bHVtaQ==";
 var em = "ZW1pcmk=";
 var number = "b3JpZ2luYWw=";
+var odo = "ø";
 
 if (caving.length == 1)
 {
@@ -26,7 +27,7 @@ if (caving.length == 1)
     if (caving[0] == "" || caving[0] == null) throw new Error("Do make a guess.");
 
     // unknown
-    if (caving[0] != window.atob(bird) && caving[0] != window.atob(em) && caving[0] != window.atob(number))
+    if (caving[0] != window.atob(bird) && caving[0] != window.atob(em) && caving[0] != window.atob(number) && caving[0] != odo)
     {
         scrollLeft.forEach(el => {
             el.innerHTML = "No, who is this?&nbsp;&nbsp;"
@@ -42,13 +43,27 @@ if (caving.length == 1)
             el.innerHTML = "The flightless bird.&nbsp;&nbsp;"
             el.classList.add("bird");
         });
-
+        
         scrollLeft.forEach(el => {
-            el.innerHTML = "Alone, inside its box of wonders.&nbsp;&nbsp;&nbsp;&nbsp;"
-            el.classList.add("wrong");
+            el.innerHTML = "Fragmented, inside its box of wonders.&nbsp;&nbsp;&nbsp;&nbsp;"
+            el.classList.add("correct");
         });
     }
+    
+    // odo
+    if (caving[0] == odo)
+    {
+        scrollRight.forEach(el => {
+            el.innerHTML = "The formless core.&nbsp;&nbsp;"
+            el.classList.add("odo");
+        });
 
+        scrollLeft.forEach(el => {
+            el.innerHTML = "Fragmented, exploring the universe.&nbsp;&nbsp;&nbsp;&nbsp;"
+            el.classList.add("correct");
+        });
+    }
+        
     // em
     if (caving[0] == window.atob(em))
     {

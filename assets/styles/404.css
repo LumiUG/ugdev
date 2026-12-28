@@ -76,6 +76,10 @@ main {
     color: rgba(70, 200, 255, 0.8) !important;
     filter: drop-shadow(1px 1px 10px rgba(70, 200, 255, 0.8)) !important;
 }
+.odo {
+    color: rgba(255, 70, 70, 0.8) !important;
+    filter: drop-shadow(1px 1px 10px rgba(255, 70, 70, 0.8)) !important;
+}
 .em {
     color: rgba(150, 70, 255, 0.8) !important;
     filter: drop-shadow(1px 1px 10px rgba(150, 70, 255, 0.8)) !important;

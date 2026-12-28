@@ -3,7 +3,7 @@ var socials = await fetch('/assets/data/socials.json')
     .then((response) => response.json())
     .then((data) => { return data });
 
-// Update the random message.
+// List of random messages: I've considered this being a json file, but this is better rn with comments.
 const randMessages = [
     "Hello world.",
     "Why hello there- Welcome!",
@@ -181,7 +181,7 @@ const randMessages = [
     "And all my friends could see it, and all my friends knew", // 867 - January
     "Driving through Houston, we have a problem", // Sings: The Inimitable Sound of Archie Henderson - Driving Through Houston
     "Heart attacks, yeah every single day now!", // Silly Love Songs For Unfortunate Breakups - Power Walker
-    "Blurring out the dreams we had and all the time with you", // UNBEATABLE (ALBUM) - NO 
+    "Blurring out the dreams we had and all the time with you", // UNBEATABLE - No Signal
     "but if i'm not creating, what the fuck am i for?", // Jamie Paige - Bittersweet
     "Hour 9 of driving...", // Jamie Paige - Clouddrop
     "Baby do you know what you wanna hear?", // Jamie Paige - Clouddrop

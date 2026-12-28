@@ -5,8 +5,10 @@
 	--yellow: rgb(225, 255, 55);
 	--orange: rgb(255, 172, 55);
 	--pink: rgb(255, 55, 255);
+	--purple: rgb(158, 55, 255);
 	--lightblue: rgb(55, 255, 255);
 	--lightgrey: rgb(110, 110, 110);
+	--dark: rgb(60, 60, 60);
 	--mutedgreen: rgb(95, 160, 81);
 }
 
@@ -206,6 +208,10 @@ a:visited {
 	color: var(--pink);
 	text-shadow: 0px 0px 6px #9d3698;
 }
+.pu {
+	color: var(--purple);
+	text-shadow: 0px 0px 6px #74369d;
+}
 .lb {
 	color: var(--lightblue);
 	text-shadow: 0px 0px 6px #369d9d;
@@ -225,6 +231,9 @@ a:visited {
 	color: transparent;
 	text-shadow: 0px 0px 12px #ffffffcd;
 	user-select: none;
+}
+.od {
+	animation: odo 8s linear infinite;
 }
 
 /* Animations */
@@ -319,6 +328,17 @@ a:visited {
 	91% {
 		color: rgb(255, 0, 127);
 		text-shadow: 0px 0px 6px #9d3676;
+	}
+}
+
+@keyframes odo {
+	0%, 18%, 30%, 100% {
+		color: rgb(255, 0, 0);
+		text-shadow: 0px 0px 6px #9d3636;
+	}
+	20% {
+		color: var(--lightblue);
+		text-shadow: 0px 0px 6px #369d9d;
 	}
 }
 
